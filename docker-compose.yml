@@ -1,0 +1,9 @@
+name: yavaos
+services:
+  update_repo:
+    image: archlinux
+    deploy:
+      mode: global-job
+    volumes:
+      - ./:/yavaos
+    entrypoint: /yavaos/update.sh
